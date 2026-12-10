@@ -1,0 +1,10 @@
+model,epochs,oof_file,acc,bal_acc,macro_f1,mcc,f1_neg,f1_net,f1_pos,auc_ovr
+fastText,5,/kaggle/working/letterboxd_medallion/gold/oof/fastText.npy,0.539,0.535,0.526,0.2837,0.452,0.5236,0.6023,0.7221
+IndoBERT,5,/kaggle/working/letterboxd_medallion/gold/oof/IndoBERT.npy,0.5749,0.5498,0.5563,0.3201,0.4726,0.5764,0.6199,0.7477
+P0_poster_only,5,/kaggle/working/letterboxd_medallion/gold/oof/P0_poster_only.npy,0.4108,0.3905,0.3864,0.0714,0.2874,0.3902,0.4816,0.5756
+E1_early_resnet50,5,/kaggle/working/letterboxd_medallion/gold/oof/E1_early_resnet50.npy,0.564,0.5333,0.5436,0.2984,0.4622,0.5795,0.5892,0.7418
+C2_early_shuffled,5,/kaggle/working/letterboxd_medallion/gold/oof/C2_early_shuffled.npy,0.5518,0.518,0.5283,0.2768,0.4358,0.5673,0.5817,0.7244
+XLM-R,5,/kaggle/working/letterboxd_medallion/gold/oof/XLM-R.npy,0.5982,0.5928,0.5857,0.3717,0.5258,0.5632,0.6682,0.7796
+E2_early_vit,5,/kaggle/working/letterboxd_medallion/gold/oof/E2_early_vit.npy,0.5712,0.5369,0.5482,0.3085,0.4552,0.5822,0.6072,0.749
+IndoBERTweet,5,/kaggle/working/letterboxd_medallion/gold/oof/IndoBERTweet.npy,0.5972,0.5942,0.5889,0.3678,0.5444,0.5686,0.6536,0.7749
+L1_late_avg,5,/kaggle/working/letterboxd_medallion/gold/oof/L1_late_avg.npy,0.579,0.5516,0.5593,0.3253,0.4732,0.5835,0.6214,0.7306

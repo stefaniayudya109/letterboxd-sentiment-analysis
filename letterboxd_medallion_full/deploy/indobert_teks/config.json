@@ -1,0 +1,24 @@
+{
+  "name": "indobert_teks",
+  "mode": "text",
+  "text_name": "indobenchmark/indobert-base-p1",
+  "vis_name": null,
+  "max_len": 192,
+  "labels": [
+    "Negatif",
+    "Netral",
+    "Positif"
+  ],
+  "cv_metrics": {
+    "acc": 0.5749,
+    "bal_acc": 0.5498,
+    "macro_f1": 0.5563,
+    "mcc": 0.3201,
+    "f1_neg": 0.4726,
+    "f1_net": 0.5764,
+    "f1_pos": 0.6199,
+    "auc_ovr": 0.7477
+  },
+  "trained_on": 12103,
+  "n_films": 116
+}

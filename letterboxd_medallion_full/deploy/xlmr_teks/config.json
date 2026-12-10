@@ -1,0 +1,24 @@
+{
+  "name": "xlmr_teks",
+  "mode": "text",
+  "text_name": "xlm-roberta-base",
+  "vis_name": null,
+  "max_len": 192,
+  "labels": [
+    "Negatif",
+    "Netral",
+    "Positif"
+  ],
+  "cv_metrics": {
+    "acc": 0.5982,
+    "bal_acc": 0.5928,
+    "macro_f1": 0.5857,
+    "mcc": 0.3717,
+    "f1_neg": 0.5258,
+    "f1_net": 0.5632,
+    "f1_pos": 0.6682,
+    "auc_ovr": 0.7796
+  },
+  "trained_on": 12103,
+  "n_films": 116
+}
